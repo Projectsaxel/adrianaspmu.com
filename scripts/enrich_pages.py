@@ -1241,11 +1241,11 @@ def _faq_extra(label, price, up):
     else:
         qa.append((
             f"How is {label} priced?",
-            f"{label} is quoted at the consultation rather than listed at a fixed price, "
-            f"because the work needed changes from face to face. Every other service is "
-            f"published openly, from $300 to $1,380, on the "
-            f"<a href=\"{up}prices/\">price list</a>, so you can see the range the studio "
-            f"works in before you book anything."))
+            f"{label} starts at $550 with Livy or $790 with Adriana at both studios, and the "
+            f"price already includes the 2nd session scheduled 6 to 8 weeks after the "
+            f"appointment. It is listed as a starting price because the mix of strokes and "
+            f"shading changes from face to face, so the artist confirms the final number at "
+            f"the consultation. Every price is on the <a href=\"{up}prices/\">price list</a>."))
 
     qa.append((
         "Can I pay in installments?",
@@ -1521,11 +1521,12 @@ FAQ_BY_PAGE = {
          "interest. Checking your options uses a soft credit check and takes about a minute, so "
          "it does not affect your credit score. Cherry sets approval and rates independently of "
          "the studio."),
-        ("Why is combo brows the only service without a price?",
+        ("Why does combo brows show a starting price instead of a fixed one?",
          "Because the mix of strokes and shading changes from face to face, and a single number "
-         "would be wrong for most people. It is quoted at the consultation instead. Every other "
-         "service is published openly, which is the opposite of the usual practice of hiding all "
-         "prices behind a form."),
+         "would be wrong for most people. It starts at $550 with Livy or $790 with Adriana, and the "
+         "artist confirms the final number at the consultation. Every other service has one fixed "
+         "price per artist, which is the opposite of the usual practice of hiding all prices "
+         "behind a form."),
         ("Do prices differ between the Wilmington and Salem studios?",
          "No. The same 12 services are published at the same prices at both addresses: 211 Lowell "
          "Street, Suite F in Wilmington, MA, and 117A Main Street in Salem, NH. What differs "
