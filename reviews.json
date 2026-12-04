@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:59:21Z",
+ "updated": "2026-12-04T19:03:40Z",
  "units": {
   "wilmington": {
    "label": "Wilmington, MA",
@@ -1635,16 +1635,6 @@
    "month": "July 2026",
    "source": "google"
   },
-  "fresha-8ae071b6dd802547": {
-   "id": "fresha-8ae071b6dd802547",
-   "unit": "wilmington",
-   "name": "Denise Q.",
-   "rating": 5,
-   "text": "From the moment you step in, you are treated like royalty. The atmosphere is so relaxing. I honestly wanted to just be allowed to hang out there. The procedure was done by Miss Adriana herself while she was instructing two students. I had my lips color corrected and blushed to look whole again as well as my eyebrows microbladed. I couldn&apos;t be happier with the results. The pictures I&apos;m attaching are VERY swollen, but you can see the precision in the procedure.",
-   "date": "2026-11-13",
-   "month": "November 2026",
-   "source": "fresha"
-  },
   "fresha-2e997125fa98dbfb": {
    "id": "fresha-2e997125fa98dbfb",
    "unit": "wilmington",
@@ -1683,6 +1673,16 @@
    "text": "I travel all the way from Europe to do my eyebrows with Adriana .She is absolutely amazing .!!! Sofia at the reception is very kind and helpful. The spa is elegant and spotless!! A wonderful experience at Adriana&apos;s PMU Spa!",
    "date": "2026-11-27",
    "month": "November 2026",
+   "source": "fresha"
+  },
+  "fresha-769bc74f2eb348ee": {
+   "id": "fresha-769bc74f2eb348ee",
+   "unit": "wilmington",
+   "name": "Ricardo G.",
+   "rating": 5,
+   "text": "very good service,exelent clean place with very profesional people",
+   "date": "2026-12-03",
+   "month": "December 2026",
    "source": "fresha"
   },
   "fresha-503478483a049d50": {
@@ -2059,6 +2059,7 @@
   },
   "_home": {
    "all": [
+    "fresha-769bc74f2eb348ee",
     "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g",
     "fresha-981b1bec65ff6f90",
     "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ",
@@ -2069,8 +2070,7 @@
     "fresha-86980d39e27b23a8",
     "AbFvOqk4VnbcH9jSDLJRXcqdrOrcHHpqLx1Lsv2gMbKyh3JYLDn7odEtFh7ZoWFrTdqsOpGkaGEfNQ",
     "fresha-b016c170323c3c4f",
-    "AbFvOqlTho0EVsQtnFXrJo-AEhnLWvrP6azujQra5AulXlrIYP617FVnl7-XjfYIJZ4xKJ4uLVQpdA",
-    "fresha-503478483a049d50"
+    "AbFvOqlTho0EVsQtnFXrJo-AEhnLWvrP6azujQra5AulXlrIYP617FVnl7-XjfYIJZ4xKJ4uLVQpdA"
    ]
   }
  }
