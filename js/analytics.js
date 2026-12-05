@@ -393,10 +393,24 @@
         });
         return;
       }
+      // Ligar e SMS sao eventos separados: phone_click = ligar,
+      // sms_click = mandar mensagem de texto. "location" diz de qual
+      // loja era o numero (pelo proprio numero, nao pela pagina).
       if (href.indexOf("tel:") === 0) {
         gtagSafe("phone_click", {
           location: unitFromHref(href),
           phone: href.replace("tel:", ""),
+          contact_method: "call",
+          link_text: (a.textContent || "").trim().slice(0, 60),
+        });
+        return;
+      }
+      if (href.indexOf("sms:") === 0) {
+        gtagSafe("sms_click", {
+          location: unitFromHref(href),
+          phone: href.replace("sms:", "").split("?")[0].split("&")[0],
+          contact_method: "sms",
+          link_text: (a.textContent || "").trim().slice(0, 60),
         });
         return;
       }
