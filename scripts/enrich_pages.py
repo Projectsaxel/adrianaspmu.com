@@ -739,6 +739,52 @@ def add_city_studio(s, path_rel):
     return s[:fim] + bloco + s[fim:]
 
 
+# --- Microblading em Salem, NH: calendario local (05/12/2026) -------------
+# Pedido da Rachel: a pagina /services/eyebrows/microblading/salem-nh/ tinha
+# 1.453 palavras mas so 12 aparicoes em 3 meses, e a IA do Google nao cita a
+# Adriana em "microblading salem nh". Bloco UNICO desta pagina (nao vai pras
+# outras cidades): como o ano de Salem (lagos e Canobie no verao, frio e
+# aquecimento no inverno, casamentos) muda a melhor data de agendar. Prazos
+# copiados do /aftercare/ (14 dias sem agua, 4 semanas sem sol, 7-10 dias sem
+# suor, 10-14 dias de descamacao, 2a sessao em 6-8 semanas). Nada de preco.
+SALEM_MICRO = """
+<section class="section section-alt" id="salem-local-calendar"><div class="container service-prose">
+  <h2>How Does the Salem, NH Calendar Change When You Should Book Microblading?</h2>
+  <p class="direct-answer">Microblading needs 14 days away from pools, lakes and the ocean, 4 weeks out of direct sun, and a 2nd session 6 to 8 weeks after the first, so the best date to book in Salem, NH depends on your season: summer on the water, winter in heated rooms and on the slopes, or a wedding already on the calendar.</p>
+  <h3>Summer: Canobie Lake, Arlington Mill Reservoir and the Seacoast</h3>
+  <p>A Salem summer tends to revolve around water: Canobie Lake and the amusement park on its shore, Arlington Mill Reservoir, and day trips east to Hampton Beach. Pools, hot tubs, lakes and the ocean are off-limits for 14 days after microblading, and direct sun for 4 weeks, because chlorine, salt and bacteria can pull pigment out of skin that is still closing. If a lake weekend or a beach week is already planned, book the first session at least two weeks before it, and place the 2nd session so its own two weeks also stay clear of the trip.</p>
+  <h3>Winter: Heated Rooms, Cold Air and Ski Weekends</h3>
+  <p>From December to March, forced-air heat indoors and cold, dry air outside are the norm in southern New Hampshire. During the 10 to 14 days of flaking, the brows stay dry and product-free: no moisturizer, cleanser or sunscreen on the area, even when the skin around it feels tight. Flakes are left to fall on their own, because picking them takes pigment with them. A ski or snowboard trip counts as intense exercise, so heavy sweating waits 7 to 10 days, and once the brows have healed they get SPF 30+ on the mountain, since snow reflects sunlight back onto the face.</p>
+  <h3>Weddings and Events: Count Back 10 Weeks</h3>
+  <p>The 2nd session is scheduled 6 to 8 weeks after the first, once the skin has finished its full healing cycle, and it needs its own two weeks of flaking. For a wedding, a graduation or a family trip, the cleanest result comes from booking the first session at least 10 weeks before the date.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="When to book microblading before an event">
+  <table>
+    <caption>When to book the first microblading session before an event</caption>
+    <thead>
+      <tr><th scope="col">Event</th><th scope="col">Book the first session by</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Valentine's Day, February 14</td><td>Early December</td></tr>
+      <tr><td>Mid-June wedding</td><td>Early April</td></tr>
+      <tr><td>Labor Day weekend at the lake or the beach</td><td>Late June</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>Skin Type: When Salem Clients Are Steered to Nano or Powder Brows</h3>
+  <p>Microblading suits normal to dry skin and lasts 12 to 24 months. Clients with oily skin, or who want a softer, filled look, are often steered at the consultation to Nano Brows or Powder Brows, both done at the same Salem studio and both lasting 1 to 3 years. The consultation at 117A Main Street settles the technique before any pigment goes in.</p>
+</div></section>
+"""
+
+
+def add_salem_microblading_local(s, path_rel):
+    if path_rel != "services/eyebrows/microblading/salem-nh/index.html" or 'id="salem-local-calendar"' in s:
+        return s
+    m = re.search(r'<section[^>]*>\s*<div class="container service-prose">\s*<h2>What Backs the Artist', s)
+    if not m:
+        return s
+    return s[:m.start()] + SALEM_MICRO.strip() + "\n\n" + s[m.start():]
+
+
 
 # --- B08: foto de RESULTADO nas paginas servico-cidade (22/09/2026) ------
 # As 26 paginas servico-cidade tinham UMA foto so, e era a mesma em todas:
@@ -2741,6 +2787,7 @@ def main():
                 s = add_proof(s, rel)
                 s = add_licenca(s, rel)
                 s = add_city_studio(s, rel)
+                s = add_salem_microblading_local(s, rel)
                 s = add_img_text(s, rel)
                 s = add_financing(s, rel)
                 s = add_faq_items(s, rel)
