@@ -785,6 +785,93 @@ def add_salem_microblading_local(s, path_rel):
     return s[:m.start()] + SALEM_MICRO.strip() + "\n\n" + s[m.start():]
 
 
+# --- Paginas de cidade fora do indice: bloco local unico (07/12/2026) -------
+# combination-brows/wilmington-ma e dark-lip-neutralization/salem-nh estao
+# "rastreada, nao indexada" desde out/2026 (URL Inspection). O Google ve o par
+# Salem x Wilmington quase igual e guarda so um. Bloco UNICO de cada pagina,
+# no mesmo molde do SALEM_MICRO: como planejar o servico ao longo do ano.
+# Fatos copiados do /aftercare/ e da pagina-mae do servico (2 a 3 horas, 1 a 3
+# anos, 2 a 4 sessoes de neutralizacao, resultado julgado em 4 a 6 semanas,
+# 14 dias sem agua, 4 semanas sem sol, 7-10 dias sem suor, balm 2-3x nas
+# sobrancelhas e 4-6x nos labios, 7 dias sem comida picante/bebida quente,
+# herpes labial com o medico antes). Sem preco novo, sem prazo entre sessoes
+# de labio (a pagina-mae diz 6-8 e 8-12 semanas em lugares diferentes).
+WILM_COMBO = """
+<section class="section section-alt" id="wilmington-combo-plan"><div class="container service-prose">
+  <h2>How Should You Plan Combo Brows Around a Wilmington, MA Year?</h2>
+  <p class="direct-answer">Combo Brows takes 2 to 3 hours in the chair at 211 Lowell Street, needs 14 days away from pools, lakes and the ocean and 4 weeks out of direct sun, and is finished by the included 2nd session 6 to 8 weeks later, so the cleanest result comes from booking around your summer plans, the dry winter months and any date already on the calendar.</p>
+  <h3>The Week Before: Let the Brows Grow In</h3>
+  <p>Combo Brows places hair-like strokes at the front of the brow and soft shading through the body, and the artist designs both around the hairs you already have. That is why tweezing, waxing and tinting stop 1 week before the appointment. Botox, filler, a chemical peel or laser near the brows call for a waiting period first, commonly at least two weeks and set by the artist. Plan for 2 to 3 hours at the studio, open Monday through Saturday, 10 to 6, and come after a light meal.</p>
+  <h3>Summer: Lake Weekends, Beach Days and the Pool</h3>
+  <p>Pools, hot tubs, lakes and the ocean are off-limits for 14 days after each session, and direct sun and tanning beds for 4 weeks, because chlorine, salt and UV pull pigment out of skin that is still closing. If a Cape week or a lake weekend is booked, place the first session at least two weeks before it and check that the 2nd session, 6 to 8 weeks later, does not land right before the trip either. Once healed, SPF 30+ on the brows protects the shading for years, since sun keeps fading pigment as long as it stays in the skin.</p>
+  <h3>Winter: Dry Heat and 10 to 14 Days of Flaking</h3>
+  <p>Through a Massachusetts winter, indoor heat and cold air dry the skin out, and the brows will feel tight while they flake. For 10 to 14 days they get only the thin aftercare balm, 2 to 3 times a day, and no cleanser, sunscreen or moisturizer. Flakes fall on their own; picking them takes pigment with them. Heavy sweating from the gym or a ski trip waits 7 to 10 days.</p>
+  <h3>Events: Count Back 10 Weeks</h3>
+  <p>The 2nd session needs its own healing time after it, so for a wedding, a graduation or a family photo the first Combo Brows session goes on the calendar at least 10 weeks before the date.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="When to book Combo Brows before an event">
+  <table>
+    <caption>When to book the first Combo Brows session before an event</caption>
+    <thead>
+      <tr><th scope="col">Event</th><th scope="col">Book the first session by</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Mother's Day, second Sunday of May</td><td>Late February</td></tr>
+      <tr><td>Mid-June wedding</td><td>Early April</td></tr>
+      <tr><td>Thanksgiving family photos</td><td>Mid-September</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>Strokes, Shading or Both</h3>
+  <p>Combo Brows typically lasts 1 to 3 years and suits clients who want more fullness than strokes alone. A client who wants only strokes is pointed to Microblading or Nano Brows, and one who wants only a filled, powdered look to Ombr&eacute; Shading, all performed at the same Wilmington studio. The consultation settles the technique before any pigment is opened.</p>
+</div></section>
+"""
+
+SALEM_DARKLIP = """
+<section class="section section-alt" id="salem-darklip-plan"><div class="container service-prose">
+  <h2>How Do You Plan Dark Lip Neutralization Sessions From Salem, NH?</h2>
+  <p class="direct-answer">Dark Lip Neutralization usually takes two to four sessions, and each one is judged only after the lips have fully healed, at 4 to 6 weeks, so a Salem, NH client is planning across several months rather than one visit: the cold-sore conversation with a doctor, summer water and sun, and dry winter air all shape which dates work.</p>
+  <h3>Before the First Session: The Cold-Sore Question</h3>
+  <p>Anyone with a history of cold sores (HSV-1) raises it with a doctor before booking, not after, because needle work on the lips can trigger an outbreak, even years after the last one. Some clinicians prescribe a preventive antiviral before and after each session. An active cold sore postpones the appointment until the skin clears.</p>
+  <h3>Why It Is a Plan, Not One Appointment</h3>
+  <p>Neutralization adds warm tone to cancel cool, dark or blue-grey pigment, so a freshly healed lip can look warmer or more orange-leaning before it settles. That is expected, and it is why nothing is corrected before the 4-to-6-week healed result. The first session and the 2nd session are both included in the price; how many more a client needs depends on how dark the starting tone is, and the consultation at 117A Main Street gives that estimate before anything starts. Once the tone is even, Lip Blush can add colour on top.</p>
+  <h3>Summer: Canobie Lake, Hampton Beach and Cookouts</h3>
+  <p>For 14 days after each session the lips stay out of pools, hot tubs, lakes and the ocean, and for 4 weeks out of direct sun and tanning beds. For 7 days, spicy food, hot drinks, citrus and salty snacks wait too, and a straw keeps drinks off the lip line, which matters at a summer cookout or a day on the water. Booking each session two weeks clear of a beach or lake trip keeps the healing on track.</p>
+  <h3>Winter: Dry Air and More Balm</h3>
+  <p>Lips need more balm than brows: 4 to 6 times a day, or whenever they feel dry, through the 10 to 14 days of flaking. A New Hampshire winter, with heated rooms and cold wind, means reaching for it more often. Coffee and hot cocoa wait 7 days, and flakes are left to fall on their own.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="What to avoid after each Dark Lip Neutralization session">
+  <table>
+    <caption>What to avoid after each Dark Lip Neutralization session</caption>
+    <thead>
+      <tr><th scope="col">Avoid</th><th scope="col">For how long</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Spicy food, hot drinks, citrus, salty snacks</td><td>7 days</td></tr>
+      <tr><td>Heavy sweating, intense exercise</td><td>7 to 10 days</td></tr>
+      <tr><td>Makeup or lipstick on the lips</td><td>10 to 14 days</td></tr>
+      <tr><td>Pools, hot tubs, lakes, ocean</td><td>14 days</td></tr>
+      <tr><td>Direct sun and tanning beds</td><td>4 weeks</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+"""
+
+_LOCAL_PLANS = {
+    "services/eyebrows/combination-brows/wilmington-ma/index.html": ("wilmington-combo-plan", WILM_COMBO),
+    "services/lips/dark-lip-neutralization/salem-nh/index.html": ("salem-darklip-plan", SALEM_DARKLIP),
+}
+
+
+def add_city_local_plan(s, path_rel):
+    alvo = _LOCAL_PLANS.get(path_rel)
+    if not alvo or f'id="{alvo[0]}"' in s:
+        return s
+    m = re.search(r'<section[^>]*>\s*<div class="container service-prose">\s*<h2>What Backs the Artist', s)
+    if not m:
+        return s
+    return s[:m.start()] + alvo[1].strip() + "\n\n" + s[m.start():]
+
+
 
 # --- B08: foto de RESULTADO nas paginas servico-cidade (22/09/2026) ------
 # As 26 paginas servico-cidade tinham UMA foto so, e era a mesma em todas:
@@ -2788,6 +2875,7 @@ def main():
                 s = add_licenca(s, rel)
                 s = add_city_studio(s, rel)
                 s = add_salem_microblading_local(s, rel)
+                s = add_city_local_plan(s, rel)
                 s = add_img_text(s, rel)
                 s = add_financing(s, rel)
                 s = add_faq_items(s, rel)
