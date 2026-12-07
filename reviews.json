@@ -1,20 +1,50 @@
 {
- "updated": "2026-12-04T19:03:40Z",
+ "updated": "2026-12-07T23:49:24Z",
  "units": {
   "wilmington": {
    "label": "Wilmington, MA",
    "maps": "https://maps.google.com/?cid=16715673055892397510",
    "rating": 4.9,
-   "total": 230
+   "total": 233
   },
   "salem": {
    "label": "Salem, NH",
    "maps": "https://maps.google.com/?cid=8332848331847351639",
    "rating": 4.5,
-   "total": 13
+   "total": 15
   }
  },
  "reviews": {
+  "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A": {
+   "id": "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
+   "unit": "wilmington",
+   "name": "Karla M.",
+   "rating": 5,
+   "text": "Adriana took the time to ask me exactly what I wanted, and gave me her professional opinion which I really appreciate. She explained everything very well. The office was immaculate and both her and the front desk girl were a pleasure to talk to and work with! I highly recommend! Just look at the before and after for my brows!",
+   "date": "2026-12-06",
+   "month": "December 2026",
+   "source": "google"
+  },
+  "AbFvOqmalTNB0h-q-MjugGqjCENLWXLO65We3_TgEpH2IqpGe6v5uKsZnwj1-amdo4_z3GUPkLQM": {
+   "id": "AbFvOqmalTNB0h-q-MjugGqjCENLWXLO65We3_TgEpH2IqpGe6v5uKsZnwj1-amdo4_z3GUPkLQM",
+   "unit": "wilmington",
+   "name": "Josefina D.",
+   "rating": 5,
+   "text": "I'm so lucky to have found Adriana and Livy; they're both incredibly professional. The results they give my eyebrows this time and in the past are amazing. I'll definitely be back to them. 100% recommended!",
+   "date": "2025-11-22",
+   "month": "November 2025",
+   "source": "google"
+  },
+  "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk": {
+   "id": "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
+   "unit": "wilmington",
+   "name": "Danielle I.",
+   "rating": 5,
+   "text": "Another amazing experience with Adrianna! My microblading is perfection everytime!!",
+   "date": "2026-12-04",
+   "month": "December 2026",
+   "source": "google"
+  },
   "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ": {
    "id": "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ",
    "unit": "wilmington",
@@ -733,16 +763,6 @@
    "text": "I had an amazing experience and will be definitely referring friends and family to adriana's salon for nano blading.",
    "date": "2025-12-10",
    "month": "December 2025",
-   "source": "google"
-  },
-  "AbFvOqmalTNB0h-q-MjugGqjCENLWXLO65We3_TgEpH2IqpGe6v5uKsZnwj1-amdo4_z3GUPkLQM": {
-   "id": "AbFvOqmalTNB0h-q-MjugGqjCENLWXLO65We3_TgEpH2IqpGe6v5uKsZnwj1-amdo4_z3GUPkLQM",
-   "unit": "wilmington",
-   "name": "Josefina D.",
-   "rating": 5,
-   "text": "I'm so lucky to have found Adriana and Livy; they're both incredibly professional. The results they give my eyebrows this time and in the past are amazing. I'll definitely be back to them. 100% recommended!",
-   "date": "2025-11-22",
-   "month": "November 2025",
    "source": "google"
   },
   "AbFvOqlw5-R_qqe1En0PdaesU5-kRzRDiHN1tcVuX6WvSiKy69g0yHlxjbQ5HFVJyKBy9Iw0pOrtDQ": {
@@ -1535,6 +1555,26 @@
    "month": "May 2023",
    "source": "google"
   },
+  "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ": {
+   "id": "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
+   "unit": "salem",
+   "name": "Poliana S.",
+   "rating": 5,
+   "text": "I’ve been seeing Livy for my microblading for 4 years now and she is always professional. She has a very light touch and a kind heart. I always feel comfortable with her and highly recommend her.",
+   "date": "2026-12-05",
+   "month": "December 2026",
+   "source": "google"
+  },
+  "AbFvOqlNQj38b8lLB1evsdCZGiWdP7m9avJgkK85tDjScmsSxFQAv00EpLBet1pAhrvcimNGnKC_": {
+   "id": "AbFvOqlNQj38b8lLB1evsdCZGiWdP7m9avJgkK85tDjScmsSxFQAv00EpLBet1pAhrvcimNGnKC_",
+   "unit": "salem",
+   "name": "Edvania M.",
+   "rating": 5,
+   "text": "This is my third time here! Imagine a wonderful experience, I love the procedure, I leave feeling like a different woman, and I highly recommend it. They are very attentive, from the reception onwards. Livy is a lovely person and an exceptional professional.",
+   "date": "2026-12-05",
+   "month": "December 2026",
+   "source": "google"
+  },
   "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g": {
    "id": "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g",
    "unit": "salem",
@@ -1635,16 +1675,6 @@
    "month": "July 2026",
    "source": "google"
   },
-  "fresha-2e997125fa98dbfb": {
-   "id": "fresha-2e997125fa98dbfb",
-   "unit": "wilmington",
-   "name": "Mary D.",
-   "rating": 5,
-   "text": "Wonderful office- friendly, clean and calming! Adriana listens to your “wants” and acheives them! Awesome detail, happy client!",
-   "date": "2026-11-17",
-   "month": "November 2026",
-   "source": "fresha"
-  },
   "fresha-981b1bec65ff6f90": {
    "id": "fresha-981b1bec65ff6f90",
    "unit": "wilmington",
@@ -1683,16 +1713,6 @@
    "text": "very good service,exelent clean place with very profesional people",
    "date": "2026-12-03",
    "month": "December 2026",
-   "source": "fresha"
-  },
-  "fresha-503478483a049d50": {
-   "id": "fresha-503478483a049d50",
-   "unit": "salem",
-   "name": "Ilona R.",
-   "rating": 5,
-   "text": "My permanent eyeliner looks great! There was no pain and I am excited to wake up every day looking great without having to put on makeup.",
-   "date": "2026-09-19",
-   "month": "September 2026",
    "source": "fresha"
   },
   "fresha-b016c170323c3c4f": {
@@ -1734,6 +1754,16 @@
    "date": "2026-10-27",
    "month": "October 2026",
    "source": "fresha"
+  },
+  "fresha-b22742ba9f2fd33b": {
+   "id": "fresha-b22742ba9f2fd33b",
+   "unit": "salem",
+   "name": "Karla M.",
+   "rating": 5,
+   "text": "Adriana took the time to ask me exactly what I wanted, and gave me her professional opinion which I really appreciate. She explained everything very well. The office was immaculate and both her and the front desk girl were a pleasure to talk to and work with! I highly recommend! Just look at the before and after!",
+   "date": "2026-12-05",
+   "month": "December 2026",
+   "source": "fresha"
   }
  },
  "selection": {
@@ -1773,19 +1803,19 @@
   },
   "microblading": {
    "all": [
-    "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw",
-    "AbFvOqkr3svnGvmen-7MjzTJ94N0gJAbYrnp5m23Ah-_BYJKz8BK3mv5QUqCzxYcNYprXV7aucWQJg",
-    "AbFvOqkYVvjqCZB9d_8lhGC1REwenZEgM-5o3-z8ux8cF0jhh4YXHsnGPChVx-gWmDcmucg2e8ij5Q"
+    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
+    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
+    "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw"
    ],
    "wilmington": [
+    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
     "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw",
-    "AbFvOqkr3svnGvmen-7MjzTJ94N0gJAbYrnp5m23Ah-_BYJKz8BK3mv5QUqCzxYcNYprXV7aucWQJg",
-    "AbFvOqkYVvjqCZB9d_8lhGC1REwenZEgM-5o3-z8ux8cF0jhh4YXHsnGPChVx-gWmDcmucg2e8ij5Q"
+    "AbFvOqkr3svnGvmen-7MjzTJ94N0gJAbYrnp5m23Ah-_BYJKz8BK3mv5QUqCzxYcNYprXV7aucWQJg"
    ],
    "salem": [
-    "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw",
-    "AbFvOqkr3svnGvmen-7MjzTJ94N0gJAbYrnp5m23Ah-_BYJKz8BK3mv5QUqCzxYcNYprXV7aucWQJg",
-    "AbFvOqkYVvjqCZB9d_8lhGC1REwenZEgM-5o3-z8ux8cF0jhh4YXHsnGPChVx-gWmDcmucg2e8ij5Q"
+    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
+    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
+    "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw"
    ]
   },
   "powder-brows": {
@@ -1824,19 +1854,19 @@
   },
   "eyebrows": {
    "all": [
-    "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g",
-    "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ",
-    "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw"
+    "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
+    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
+    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk"
    ],
    "wilmington": [
-    "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ",
-    "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw",
-    "AbFvOqk4VnbcH9jSDLJRXcqdrOrcHHpqLx1Lsv2gMbKyh3JYLDn7odEtFh7ZoWFrTdqsOpGkaGEfNQ"
+    "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
+    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
+    "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ"
    ],
    "salem": [
+    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
     "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g",
-    "AbFvOqn7FLBq-UwIXy1bE9PZb97t1QW1nsz-1XjgIxfG0QCe2BKlXojGx7ukOsHflcNDieLTJEWZ",
-    "AbFvOqlTho0EVsQtnFXrJo-AEhnLWvrP6azujQra5AulXlrIYP617FVnl7-XjfYIJZ4xKJ4uLVQpdA"
+    "AbFvOqn7FLBq-UwIXy1bE9PZb97t1QW1nsz-1XjgIxfG0QCe2BKlXojGx7ukOsHflcNDieLTJEWZ"
    ]
   },
   "lip-blush": {
@@ -2042,35 +2072,34 @@
   },
   "_any": {
    "all": [
-    "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g",
-    "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ",
-    "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw"
+    "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
+    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
+    "AbFvOqlNQj38b8lLB1evsdCZGiWdP7m9avJgkK85tDjScmsSxFQAv00EpLBet1pAhrvcimNGnKC_"
    ],
    "wilmington": [
-    "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ",
-    "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw",
-    "AbFvOqk4VnbcH9jSDLJRXcqdrOrcHHpqLx1Lsv2gMbKyh3JYLDn7odEtFh7ZoWFrTdqsOpGkaGEfNQ"
+    "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
+    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
+    "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ"
    ],
    "salem": [
-    "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g",
-    "AbFvOqn7FLBq-UwIXy1bE9PZb97t1QW1nsz-1XjgIxfG0QCe2BKlXojGx7ukOsHflcNDieLTJEWZ",
-    "AbFvOqlTho0EVsQtnFXrJo-AEhnLWvrP6azujQra5AulXlrIYP617FVnl7-XjfYIJZ4xKJ4uLVQpdA"
+    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
+    "AbFvOqlNQj38b8lLB1evsdCZGiWdP7m9avJgkK85tDjScmsSxFQAv00EpLBet1pAhrvcimNGnKC_",
+    "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g"
    ]
   },
   "_home": {
    "all": [
+    "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
     "fresha-769bc74f2eb348ee",
-    "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g",
+    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
     "fresha-981b1bec65ff6f90",
-    "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ",
-    "fresha-2e997125fa98dbfb",
-    "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw",
+    "AbFvOqlNQj38b8lLB1evsdCZGiWdP7m9avJgkK85tDjScmsSxFQAv00EpLBet1pAhrvcimNGnKC_",
     "fresha-e57a17ec47ccf82b",
-    "AbFvOqn7FLBq-UwIXy1bE9PZb97t1QW1nsz-1XjgIxfG0QCe2BKlXojGx7ukOsHflcNDieLTJEWZ",
+    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
     "fresha-86980d39e27b23a8",
-    "AbFvOqk4VnbcH9jSDLJRXcqdrOrcHHpqLx1Lsv2gMbKyh3JYLDn7odEtFh7ZoWFrTdqsOpGkaGEfNQ",
+    "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g",
     "fresha-b016c170323c3c4f",
-    "AbFvOqlTho0EVsQtnFXrJo-AEhnLWvrP6azujQra5AulXlrIYP617FVnl7-XjfYIJZ4xKJ4uLVQpdA"
+    "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ"
    ]
   }
  }
