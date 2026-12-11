@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:49:24Z",
+ "updated": "2026-12-11T03:28:00Z",
  "units": {
   "wilmington": {
    "label": "Wilmington, MA",
@@ -30,7 +30,7 @@
    "unit": "wilmington",
    "name": "Josefina D.",
    "rating": 5,
-   "text": "I'm so lucky to have found Adriana and Livy; they're both incredibly professional. The results they give my eyebrows this time and in the past are amazing. I'll definitely be back to them. 100% recommended!",
+   "text": "I'm so lucky to have found Adriana and Livy; they're both incredibly professional. The results they achieve on my eyebrows this time and in the past are amazing. I'll definitely be back to them. 100% recommended!",
    "date": "2025-11-22",
    "month": "November 2025",
    "source": "google"
@@ -1715,16 +1715,6 @@
    "month": "December 2026",
    "source": "fresha"
   },
-  "fresha-b016c170323c3c4f": {
-   "id": "fresha-b016c170323c3c4f",
-   "unit": "salem",
-   "name": "Linda R.",
-   "rating": 5,
-   "text": "Adriana created the eyebrows I’ve always wanted. She is meticulous at at what she does! Love, love, love my eyebrows. ❤️",
-   "date": "2026-09-22",
-   "month": "September 2026",
-   "source": "fresha"
-  },
   "fresha-ec48cc1c61b5fe80": {
    "id": "fresha-ec48cc1c61b5fe80",
    "unit": "salem",
@@ -2098,7 +2088,6 @@
     "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
     "fresha-86980d39e27b23a8",
     "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g",
-    "fresha-b016c170323c3c4f",
     "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ"
    ]
   }
