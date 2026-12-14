@@ -856,7 +856,110 @@ SALEM_DARKLIP = """
 </div></section>
 """
 
+# --- Lip Blush (Wilmington e Salem) e Microblading Wilmington (14/12/2026) --
+# P0 do SEO-PLANO: paginas de cidade dos servicos que mais vendem quase nao
+# aparecem no Google (90 dias: lip-blush/wilmington 9 aparicoes, lip-blush/
+# salem 7, microblading/wilmington 43). Bloco UNICO de cada pagina, no molde
+# do WILM_COMBO, mas centrado no trajeto e no dia da visita daquela unidade.
+# Fatos copiados de /locations/wilmington-ma/, /locations/salem-nh/,
+# /aftercare/ e da pagina-mae do servico (2 a 3 horas, Lip Blush 2 a 3 anos,
+# Microblading 12 a 24 meses, cura julgada em 4 a 6 semanas, 2a sessao em
+# 6 a 8 semanas inclusa, balm 4-6x nos labios e 2-3x nas sobrancelhas,
+# 7 dias sem comida picante/bebida quente, herpes labial com o medico antes,
+# distancias e acessos das paginas das unidades). Sem preco novo.
+WILM_LIPBLUSH = """
+<section class="section section-alt" id="wilmington-lipblush-plan"><div class="container service-prose">
+  <h2>How Do You Plan a Lip Blush Visit to the Wilmington, MA Studio?</h2>
+  <p class="direct-answer">A Lip Blush visit to 211 Lowell Street, Suite F takes 2 to 3 hours, starts with a cold-sore check and colour selection, and is followed by a week of careful eating and drinking, 10 to 14 days of flaking, and the included 2nd session 6 to 8 weeks later, so most Wilmington clients plan two trips on Route 129 about two months apart.</p>
+  <h3>Getting There: Route 129, I-93 and the Commuter Rail</h3>
+  <p>Lowell Street is Massachusetts Route 129 itself, and Suite F sits on the ground floor about a mile from the I-93 and Route 129 interchange. Clients from Reading (2.7 miles), Woburn, Burlington, Tewksbury, Billerica, North Reading and Andover (10.6 miles) drive straight in on Route 129. Without a car, Wilmington station on the Lowell Line and North Wilmington station on the Haverhill Line both serve the town; check which line fits your starting point before booking. The studio is open Monday through Saturday, 10 to 6.</p>
+  <h3>Before the Appointment: The Cold-Sore Conversation</h3>
+  <p>Anyone who has ever had a cold sore (HSV-1) talks to a doctor before booking Lip Blush, because needle work on the lips can trigger an outbreak even years after the last one, and some clinicians prescribe a preventive antiviral for before and after the session. An active cold sore postpones the appointment. A naturally darker lip tone can also add a session, which the consultation in Suite F settles before any colour is chosen.</p>
+  <h3>The First Week: Straws, Lukewarm Drinks and Balm</h3>
+  <p>For 7 days after each session, spicy food, hot drinks, citrus and salty snacks wait, and a straw keeps liquids off the lip line, so a morning coffee on the way down Route 129 is iced or skipped that week. Lips get a thin balm 4 to 6 times a day, or whenever they feel dry, through the 10 to 14 days of flaking. The colour looks brightest in the first days and softens over the following weeks.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Lip Blush timeline for a Wilmington client">
+  <table>
+    <caption>Lip Blush timeline for a Wilmington, MA client</caption>
+    <thead>
+      <tr><th scope="col">When</th><th scope="col">What happens</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Day of the appointment</td><td>2 to 3 hours at Suite F: consultation, colour, numbing, pigment</td></tr>
+      <tr><td>Days 1 to 7</td><td>No spicy food, hot drinks, citrus or salty snacks; drink through a straw</td></tr>
+      <tr><td>Days 10 to 14</td><td>Flaking ends; balm 4 to 6 times a day until then</td></tr>
+      <tr><td>Weeks 4 to 6</td><td>Fully healed colour, the result you judge</td></tr>
+      <tr><td>Weeks 6 to 8</td><td>Included 2nd session back at 211 Lowell Street</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>How Long It Lasts</h3>
+  <p>Healed Lip Blush typically lasts 2 to 3 years, depending on skin, sun exposure and skincare. The Yearly Touch-Up, about 12 months after the 2nd session, refreshes the colour and is booked as a separate visit to the same suite.</p>
+</div></section>
+"""
+
+SALEM_LIPBLUSH = """
+<section class="section section-alt" id="salem-lipblush-plan"><div class="container service-prose">
+  <h2>How Do You Plan a Lip Blush Visit to the Salem, NH Studio?</h2>
+  <p class="direct-answer">Lip Blush at 117A Main Street takes 2 to 3 hours at one of the curtained stations, heals over 4 to 6 weeks, and is finished by the included 2nd session 6 to 8 weeks after the first, so a Salem, NH client plans two drives to Main Street, Route 97, roughly two months apart, plus one week of careful eating after each.</p>
+  <h3>Getting There: Route 97 and I-93 Exit 2</h3>
+  <p>The studio sits on Main Street, which is NH Route 97 along its full length, in the Salem Depot area about 1.5 miles from I-93 Exit 2 at Pelham Road. Clients come from Methuen (4.5 miles), Windham (5.3 miles), Pelham (6.8 miles), Haverhill (8.4 miles), North Andover (8.7 miles) and Derry (10.5 miles). Salem has no passenger rail station, and the MBTA Commuter Rail ends at Lowell and Haverhill, so clients from Massachusetts drive up. The studio is open Monday through Saturday, 10 to 6.</p>
+  <h3>Booking: More Than One Station</h3>
+  <p>Because the Salem studio runs several curtained stations rather than a single room, it can take more than one appointment at a time, and a Lip Blush client often finds a date here when the Wilmington suite is full. That helps when the 2nd session has to land inside the 6-to-8-week window. Call (978) 223-7496 with healing questions between visits.</p>
+  <h3>Before and After: Cold Sores, Coffee and Balm</h3>
+  <p>A history of cold sores (HSV-1) is raised with a doctor before booking, since needle work on the lips can trigger an outbreak, and an active one postpones the visit. After each session, spicy food, hot drinks, citrus and salty snacks wait 7 days, and a straw keeps drinks off the lip line. Lips take balm 4 to 6 times a day through the 10 to 14 days of flaking, more often in a New Hampshire winter of heated rooms and cold wind.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Lip Blush timeline for a Salem client">
+  <table>
+    <caption>Lip Blush timeline for a Salem, NH client</caption>
+    <thead>
+      <tr><th scope="col">When</th><th scope="col">What to expect</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Right after</td><td>Mild swelling</td></tr>
+      <tr><td>First few days</td><td>Brighter colour than the final result</td></tr>
+      <tr><td>Days 10 to 14</td><td>Light peeling ends</td></tr>
+      <tr><td>Weeks 4 to 6</td><td>Fully healed colour</td></tr>
+      <tr><td>Weeks 6 to 8</td><td>Included 2nd session at 117A Main Street</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>How Long It Lasts</h3>
+  <p>Healed Lip Blush typically lasts 2 to 3 years. A naturally darker lip tone can add a session; when the tone is very dark or uneven, the consultation may point to Dark Lip Neutralization first, done at the same Salem studio.</p>
+</div></section>
+"""
+
+WILM_MICRO = """
+<section class="section section-alt" id="wilmington-micro-plan"><div class="container service-prose">
+  <h2>How Do You Plan a Microblading Visit to the Wilmington, MA Studio?</h2>
+  <p class="direct-answer">Microblading at 211 Lowell Street, Suite F takes 2 to 3 hours including the brow design, needs 14 days away from pools, lakes and the ocean and 4 weeks out of direct sun, and is finished by the included 2nd session 6 to 8 weeks later; the healed strokes typically last 12 to 24 months.</p>
+  <h3>Getting There From the Route 129 Towns</h3>
+  <p>Suite F is on Route 129 itself, roughly a mile from the I-93 interchange, in a private ground-floor suite rather than a shared salon floor. Clients from Reading, Woburn, Burlington, North Reading, Tewksbury, Billerica and Andover are all within about 11 miles by road, and Wilmington and North Wilmington commuter rail stations serve the Lowell and Haverhill lines. Hours are Monday through Saturday, 10 to 6.</p>
+  <h3>The Week Before: Let the Brows Grow</h3>
+  <p>The strokes are drawn around the hairs you already have, so tweezing, waxing and tinting stop 1 week before. Come after a light meal, which helps keep blood sugar steady for a 2-to-3-hour appointment lying still under the lamp.</p>
+  <h3>Is Microblading the Right Technique for Your Skin?</h3>
+  <p>Microblading cuts each hair stroke by hand, which reads most natural on normal to dry skin. On oily skin the strokes tend to blur, and powder or combination work holds better; that is why the consultation in Suite F checks skin type before choosing between Microblading, Nano Brows, Ombr&eacute; Shading and Combo Brows, all done at the same studio.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Microblading aftercare for a Wilmington client">
+  <table>
+    <caption>Microblading aftercare for a Wilmington, MA client</caption>
+    <thead>
+      <tr><th scope="col">Avoid</th><th scope="col">For how long</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Heavy sweating, gym, intense exercise</td><td>7 to 10 days</td></tr>
+      <tr><td>Picking flakes; makeup or skincare on the brows</td><td>10 to 14 days</td></tr>
+      <tr><td>Pools, hot tubs, lakes, ocean</td><td>14 days</td></tr>
+      <tr><td>Direct sun and tanning beds</td><td>4 weeks</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>After the 2nd Session</h3>
+  <p>The 2nd session, 6 to 8 weeks after the first, fills any strokes that healed light and is already included in the price. Healed brows then get SPF 30+ whenever they are in the sun, and the Yearly Touch-Up refreshes the strokes about a year later.</p>
+</div></section>
+"""
+
 _LOCAL_PLANS = {
+    "services/lips/lip-blush/wilmington-ma/index.html": ("wilmington-lipblush-plan", WILM_LIPBLUSH),
+    "services/lips/lip-blush/salem-nh/index.html": ("salem-lipblush-plan", SALEM_LIPBLUSH),
+    "services/eyebrows/microblading/wilmington-ma/index.html": ("wilmington-micro-plan", WILM_MICRO),
     "services/eyebrows/combination-brows/wilmington-ma/index.html": ("wilmington-combo-plan", WILM_COMBO),
     "services/lips/dark-lip-neutralization/salem-nh/index.html": ("salem-darklip-plan", SALEM_DARKLIP),
 }
