@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T03:28:00Z",
+ "updated": "2026-12-14T01:54:43Z",
  "units": {
   "wilmington": {
    "label": "Wilmington, MA",
    "maps": "https://maps.google.com/?cid=16715673055892397510",
    "rating": 4.9,
-   "total": 233
+   "total": 234
   },
   "salem": {
    "label": "Salem, NH",
@@ -15,6 +15,16 @@
   }
  },
  "reviews": {
+  "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ": {
+   "id": "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
+   "unit": "wilmington",
+   "name": "Nancy A.",
+   "rating": 5,
+   "text": "Very happy with the results! Loving the eye brow microblading touch up. This is my second experience at Adriana’s and both times have been great. The staff are wonderful and friendly. Thank you!",
+   "date": "2026-12-11",
+   "month": "December 2026",
+   "source": "google"
+  },
   "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A": {
    "id": "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
    "unit": "wilmington",
@@ -1130,7 +1140,7 @@
    "unit": "wilmington",
    "name": "Rosilene S.",
    "rating": 5,
-   "text": "With joy I say that Adriana did a wonderful job!!! After losing my eyebrows during cancer, I confess I was apprehensive about whether I would like it. But Adriana was very attentive, dedicated to pleasing me and doing her best to make me feel good. It turned out very beautiful!! She did exactly what I asked and what would look good for my face shape. After going through the suffering of cancer and losses. I loved looking in the mirror and seeing that eyebrows done by a true professional make a big impact on the face. I am so grateful!! Thank you, Rosillene Silva",
+   "text": "Com alegria digo que Adriana fez um trabalho Maravilhoso!!! Depois de ter perdido minha som-brancelha. durante o câncer confesso que eu estava apreensiva se eu iria gostar. Mas Adriana foi muito atenciosa dedicada em me agradar e fazer o melhor para que eu me sentisse bem. Ficou muito bonita!! Ela fez exatamente o que pedi e o que ficasse bem para meu estilo de rosto. Depois de passar por um sofrimento do câncer e perdas. Amei me olhar no espelho e ver que uma som-brancelha feita por uma verdadeira profissional faz um grande impacto no rosto. AMEl grata!! Obrigada Rosillene Silva (Translated by Google) With joy I say that Adriana did a wonderful job!!! After losing my eyebrows during cancer, I confess I was apprehensive about whether I would like it. But Adriana was very attentive, dedicated to pleasing me and doing her best to make me feel good. It turned out very beautiful!! She did exactly what I asked and what would look good for my face shape. After going through the suffering of cancer and losses. I loved looking in the mirror and seeing that eyebrows done by a true professional make a big impact on the face. I am so grateful!! Thank you, Rosillene Silva",
    "date": "2025-05-26",
    "month": "May 2025",
    "source": "google"
@@ -1180,7 +1190,7 @@
    "unit": "wilmington",
    "name": "Cristiane S.",
    "rating": 5,
-   "text": "**Review of Adriana's work** I've been Adriana's client for 6 years and I can say with certainty that she is the best in her field! With each visit, I'm amazed by her skill and dedication. The care she takes with every detail is remarkable, and the transformation she provides is simply incredible. Adriana not only understands my needs, but also brings new ideas that always enchant me. Her technique is impeccable and the final result is always stunning. Furthermore, she is a super attentive and welcoming professional, which makes the experience even more special. I recommend her to everyone seeking quality and professionalism! Without a doubt, she is the best in the market!",
+   "text": "**Review sobre o trabalho de Adriana** Eu sou cliente da Adriana há 6 anos e posso afirmar com certeza que ela é a melhor na sua área! A cada visita, sou surpreendida pela sua habilidade e dedicação. O cuidado que ela tem com cada detalhe é notável, e a transformação que ela proporciona é simplesmente incrível. Adriana não apenas entende as minhas necessidades, mas também traz novas ideias que sempre me encantam. Sua técnica é impecável e o resultado final é sempre deslumbrante. Além disso, ela é uma profissional super atenciosa e acolhedora, o que torna a experiência ainda mais especial. Recomendo a todos que buscam qualidade e profissionalismo ! Sem dúvida, ela é a melhor do mercado! (Translated by Google) **Review of Adriana's work** I've been Adriana's client for 6 years and I can say with certainty that she is the best in her field! With each visit, I'm amazed by her skill and dedication. The care she takes with every detail is remarkable, and the transformation she provides is simply incredible. Adriana not only understands my needs, but also brings new ideas that always enchant me. Her technique is impeccable and the final result is always stunning. Furthermore, she is a super attentive and welcoming professional, which makes the experience even more special. I recommend her to everyone seeking quality and professionalism! Without a doubt, she is the best in the market!",
    "date": "2025-05-08",
    "month": "May 2025",
    "source": "google"
@@ -1450,7 +1460,7 @@
    "unit": "wilmington",
    "name": "Erika M.",
    "rating": 5,
-   "text": "I had the pleasure of getting microblading done by Adriana, and it was one of the best experiences. The workspace was super clean and comfortable, and the service, from scheduling the appointment to receiving the treatment, was excellent. Best of all, you feel comfortable and at ease, and they speak both Spanish and English. Adriana and her colleagues are excellent with anyone who chooses to have the procedure done.",
+   "text": "I had the pleasure of getting microblading done by Adriana, and it was one of the best experiences. The workspace was super clean and comfortable, and the service, from scheduling the appointment to receiving the treatment itself, was excellent. Best of all, you feel comfortable and at ease, and they speak both Spanish and English. Adriana and her colleagues are excellent with anyone who chooses to have the procedure done.",
    "date": "2024-06-28",
    "month": "June 2024",
    "source": "google"
@@ -1570,7 +1580,7 @@
    "unit": "salem",
    "name": "Edvania M.",
    "rating": 5,
-   "text": "This is my third time here! Imagine a wonderful experience, I love the procedure, I leave feeling like a different woman, and I highly recommend it. They are very attentive, from the reception onwards. Livy is a lovely person and an exceptional professional.",
+   "text": "É a terceira vez que venho aqui!Pensa em uma experiência maravilhosa, amo o procedimento,saio me sentindo outra mulher , e super indico ,muito atenciosas, desde a recepção, Livy um amor de pessoa além de uma profissional excepcional (Translated by Google) This is my third time here! Imagine a wonderful experience, I love the procedure, I leave feeling like a different woman, and I highly recommend it. They are very attentive, from the reception onwards. Livy is a lovely person and an exceptional professional.",
    "date": "2026-12-05",
    "month": "December 2026",
    "source": "google"
@@ -1793,19 +1803,19 @@
   },
   "microblading": {
    "all": [
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
-    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
-    "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw"
+    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk"
    ],
    "wilmington": [
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
-    "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw",
-    "AbFvOqkr3svnGvmen-7MjzTJ94N0gJAbYrnp5m23Ah-_BYJKz8BK3mv5QUqCzxYcNYprXV7aucWQJg"
+    "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw"
    ],
    "salem": [
     "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
-    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
-    "AbFvOqklEG5XEUgLfn_xJlw_9asCZRtzxkSLeNAzQdohRJsvrXbv6srQ26tG2I0HW82Bg62sobLVzw"
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
+    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk"
    ]
   },
   "powder-brows": {
@@ -1844,14 +1854,14 @@
   },
   "eyebrows": {
    "all": [
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
-    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
-    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk"
+    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ"
    ],
    "wilmington": [
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
-    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
-    "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ"
+    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk"
    ],
    "salem": [
     "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
@@ -2028,48 +2038,48 @@
   },
   "touch-ups": {
    "all": [
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "AbFvOqkGl7qz7cwDFmFyOI27Xv6L8JUZaJKO68FXZHEaDULHxybMMoIFgGdRgOSHQdnRUE8HYL_-0Q",
-    "AbFvOqlCxkji8IB_oKEtZEHX35tpyGmMNp04wEzM-e-8e4H6vZjrA-Mqs32M3VEApTuIKrPbfOz03w",
-    "AbFvOqk7d5a8ELtnhRiC_6ssaarZcpiW--OGtPMBP599t8p-PPJJ2sfd5VewfyKxY5bA7fudyw5MxQ"
+    "AbFvOqlCxkji8IB_oKEtZEHX35tpyGmMNp04wEzM-e-8e4H6vZjrA-Mqs32M3VEApTuIKrPbfOz03w"
    ],
    "wilmington": [
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "AbFvOqkGl7qz7cwDFmFyOI27Xv6L8JUZaJKO68FXZHEaDULHxybMMoIFgGdRgOSHQdnRUE8HYL_-0Q",
-    "AbFvOqlCxkji8IB_oKEtZEHX35tpyGmMNp04wEzM-e-8e4H6vZjrA-Mqs32M3VEApTuIKrPbfOz03w",
-    "AbFvOqk7d5a8ELtnhRiC_6ssaarZcpiW--OGtPMBP599t8p-PPJJ2sfd5VewfyKxY5bA7fudyw5MxQ"
+    "AbFvOqlCxkji8IB_oKEtZEHX35tpyGmMNp04wEzM-e-8e4H6vZjrA-Mqs32M3VEApTuIKrPbfOz03w"
    ],
    "salem": [
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "AbFvOqkGl7qz7cwDFmFyOI27Xv6L8JUZaJKO68FXZHEaDULHxybMMoIFgGdRgOSHQdnRUE8HYL_-0Q",
-    "AbFvOqlCxkji8IB_oKEtZEHX35tpyGmMNp04wEzM-e-8e4H6vZjrA-Mqs32M3VEApTuIKrPbfOz03w",
-    "AbFvOqk7d5a8ELtnhRiC_6ssaarZcpiW--OGtPMBP599t8p-PPJJ2sfd5VewfyKxY5bA7fudyw5MxQ"
+    "AbFvOqlCxkji8IB_oKEtZEHX35tpyGmMNp04wEzM-e-8e4H6vZjrA-Mqs32M3VEApTuIKrPbfOz03w"
    ]
   },
   "yearly-touch-up": {
    "all": [
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "AbFvOqkGl7qz7cwDFmFyOI27Xv6L8JUZaJKO68FXZHEaDULHxybMMoIFgGdRgOSHQdnRUE8HYL_-0Q",
-    "AbFvOqlCxkji8IB_oKEtZEHX35tpyGmMNp04wEzM-e-8e4H6vZjrA-Mqs32M3VEApTuIKrPbfOz03w",
-    "AbFvOqk7d5a8ELtnhRiC_6ssaarZcpiW--OGtPMBP599t8p-PPJJ2sfd5VewfyKxY5bA7fudyw5MxQ"
+    "AbFvOqlCxkji8IB_oKEtZEHX35tpyGmMNp04wEzM-e-8e4H6vZjrA-Mqs32M3VEApTuIKrPbfOz03w"
    ],
    "wilmington": [
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "AbFvOqkGl7qz7cwDFmFyOI27Xv6L8JUZaJKO68FXZHEaDULHxybMMoIFgGdRgOSHQdnRUE8HYL_-0Q",
-    "AbFvOqlCxkji8IB_oKEtZEHX35tpyGmMNp04wEzM-e-8e4H6vZjrA-Mqs32M3VEApTuIKrPbfOz03w",
-    "AbFvOqk7d5a8ELtnhRiC_6ssaarZcpiW--OGtPMBP599t8p-PPJJ2sfd5VewfyKxY5bA7fudyw5MxQ"
+    "AbFvOqlCxkji8IB_oKEtZEHX35tpyGmMNp04wEzM-e-8e4H6vZjrA-Mqs32M3VEApTuIKrPbfOz03w"
    ],
    "salem": [
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "AbFvOqkGl7qz7cwDFmFyOI27Xv6L8JUZaJKO68FXZHEaDULHxybMMoIFgGdRgOSHQdnRUE8HYL_-0Q",
-    "AbFvOqlCxkji8IB_oKEtZEHX35tpyGmMNp04wEzM-e-8e4H6vZjrA-Mqs32M3VEApTuIKrPbfOz03w",
-    "AbFvOqk7d5a8ELtnhRiC_6ssaarZcpiW--OGtPMBP599t8p-PPJJ2sfd5VewfyKxY5bA7fudyw5MxQ"
+    "AbFvOqlCxkji8IB_oKEtZEHX35tpyGmMNp04wEzM-e-8e4H6vZjrA-Mqs32M3VEApTuIKrPbfOz03w"
    ]
   },
   "_any": {
    "all": [
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
-    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
-    "AbFvOqlNQj38b8lLB1evsdCZGiWdP7m9avJgkK85tDjScmsSxFQAv00EpLBet1pAhrvcimNGnKC_"
+    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ"
    ],
    "wilmington": [
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
-    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
-    "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ"
+    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk"
    ],
    "salem": [
     "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
@@ -2079,16 +2089,16 @@
   },
   "_home": {
    "all": [
-    "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "fresha-769bc74f2eb348ee",
-    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
+    "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
     "fresha-981b1bec65ff6f90",
-    "AbFvOqlNQj38b8lLB1evsdCZGiWdP7m9avJgkK85tDjScmsSxFQAv00EpLBet1pAhrvcimNGnKC_",
+    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
     "fresha-e57a17ec47ccf82b",
-    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
+    "AbFvOqlNQj38b8lLB1evsdCZGiWdP7m9avJgkK85tDjScmsSxFQAv00EpLBet1pAhrvcimNGnKC_",
     "fresha-86980d39e27b23a8",
-    "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g",
-    "AbFvOqnFQe_t7g6T4UdC9uDbKQgjchbFo8jIwcHShat9H8zP-TcJsR_bh1HtCvwTfihTH1FF2h9qZQ"
+    "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
+    "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g"
    ]
   }
  }
