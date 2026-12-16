@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:54:43Z",
+ "updated": "2026-12-16T19:55:43Z",
  "units": {
   "wilmington": {
    "label": "Wilmington, MA",
@@ -1685,16 +1685,6 @@
    "month": "July 2026",
    "source": "google"
   },
-  "fresha-981b1bec65ff6f90": {
-   "id": "fresha-981b1bec65ff6f90",
-   "unit": "wilmington",
-   "name": "Jennifer L.",
-   "rating": 5,
-   "text": "I’m so happy I finally got permanent eyeliner. Livy is amazing and truly knowledgeable. Thank you Livy I’ll see you in December to get my eyebrows down.",
-   "date": "2026-11-18",
-   "month": "November 2026",
-   "source": "fresha"
-  },
   "fresha-6ff9986f580a1b67": {
    "id": "fresha-6ff9986f580a1b67",
    "unit": "wilmington",
@@ -1722,6 +1712,16 @@
    "rating": 5,
    "text": "very good service,exelent clean place with very profesional people",
    "date": "2026-12-03",
+   "month": "December 2026",
+   "source": "fresha"
+  },
+  "fresha-059fec14c64241e8": {
+   "id": "fresha-059fec14c64241e8",
+   "unit": "wilmington",
+   "name": "Morin N.",
+   "rating": 5,
+   "text": "It was awesome thank you so much . I love the work . Will strongly recommend 😍😍😩❤️❤️",
+   "date": "2026-12-15",
    "month": "December 2026",
    "source": "fresha"
   },
@@ -2089,14 +2089,14 @@
   },
   "_home": {
    "all": [
+    "fresha-059fec14c64241e8",
     "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
     "fresha-769bc74f2eb348ee",
     "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
-    "fresha-981b1bec65ff6f90",
-    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
     "fresha-e57a17ec47ccf82b",
-    "AbFvOqlNQj38b8lLB1evsdCZGiWdP7m9avJgkK85tDjScmsSxFQAv00EpLBet1pAhrvcimNGnKC_",
+    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
     "fresha-86980d39e27b23a8",
+    "AbFvOqlNQj38b8lLB1evsdCZGiWdP7m9avJgkK85tDjScmsSxFQAv00EpLBet1pAhrvcimNGnKC_",
     "AbFvOqk5YhkJ1HU-C8tZpq1TYId2Pl1PnJk2k6BeiXTdMlj8wIR8YxSLdJkDyOuH3pxSUH5Tcjqk",
     "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g"
    ]
