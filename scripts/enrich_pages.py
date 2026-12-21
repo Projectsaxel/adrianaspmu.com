@@ -956,7 +956,79 @@ WILM_MICRO = """
 </div></section>
 """
 
+# --- Nano Brows (Wilmington e Salem) (21/12/2026) ---------------------------
+# P0 do SEO-PLANO, proxima da fila depois do PR #51. A pagina-mae de Nano
+# Brows tem 530 aparicoes em 28 dias, mas as de cidade quase nao aparecem e
+# o par Salem x Wilmington e quase igual. Bloco UNICO de cada pagina, com
+# angulo diferente dos blocos de Microblading e Lip Blush: Wilmington decide
+# Nano x Microblading e encaixa a semana de trabalho; Salem cobre quem vem de
+# Massachusetts, a linha do tempo da cura e o idioma da consulta. Fatos
+# copiados da pagina-mae (agulha ultrafina, maquina digital, pele sensivel,
+# pele muito oleosa -> Ombre, 2 a 3 horas, 1 a 3 anos, cura julgada em 4 a 6
+# semanas, 2a sessao inclusa em 6 a 8 semanas, precos publicados), do
+# /aftercare/ (7-10 dias sem suor, 10-14 dias sem maquiagem, 14 dias sem
+# agua, 4 semanas sem sol) e das paginas das unidades (enderecos, distancias,
+# horario, idiomas). Sem preco novo.
+WILM_NANO = """
+<section class="section section-alt" id="wilmington-nano-plan"><div class="container service-prose">
+  <h2>Nano Brows or Microblading: How Do Wilmington, MA Clients Decide, and What Does the Week Look Like?</h2>
+  <p class="direct-answer">At 211 Lowell Street, Suite F, Nano Brows draws each hair stroke with an ultra-fine needle on a digital machine, which is gentler on sensitive skin and typically lasts 1 to 3 years, while Microblading cuts strokes by hand and lasts 12 to 24 months; the consultation picks one, the appointment takes 2 to 3 hours, and the included 2nd session follows 6 to 8 weeks later.</p>
+  <h3>Choosing Between the Two in Suite F</h3>
+  <p>Both techniques give individual hair strokes rather than a shaded finish, and both are done in the same private ground-floor suite. Nano Brows is usually the pick when the skin is sensitive or reacts easily, when brows are sparse after years of over-plucking, or when the client wants strokes that hold longer between refreshes. Very oily skin blurs fine strokes with either tool, so the consultation may point to Ombr&eacute; Shading instead. The choice is made after the artist looks at your skin and brow hair, not from a photo.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Nano Brows and Microblading compared at the Wilmington studio">
+  <table>
+    <caption>Nano Brows and Microblading at the Wilmington, MA studio</caption>
+    <thead>
+      <tr><th scope="col"></th><th scope="col">Nano Brows</th><th scope="col">Microblading</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Tool</td><td>Ultra-fine needle, digital machine</td><td>Handheld blade</td></tr>
+      <tr><td>Best for</td><td>Sensitive skin, sparse or over-plucked brows</td><td>Normal to dry skin</td></tr>
+      <tr><td>Typically lasts</td><td>1 to 3 years</td><td>12 to 24 months</td></tr>
+      <tr><td>Price with Livy / Adriana</td><td>$650 / $990</td><td>$550 / $790</td></tr>
+      <tr><td>2nd session, 6 to 8 weeks later</td><td>Included</td><td>Included</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>Fitting It Into a Work Week</h3>
+  <p>The studio is open Monday through Saturday, 10 to 6, on Route 129 about a mile from the I-93 interchange, so many clients from Reading, Woburn, Burlington and Tewksbury book a Saturday or a day off. The brows look darker and sharper than the final result for the first few days, which matters more for a Monday meeting than for a weekend. Gym sessions and heavy sweating wait 7 to 10 days, makeup and skincare stay off the brows for 10 to 14 days while they flake, and pools, hot tubs and the ocean wait 14 days.</p>
+  <h3>After Healing</h3>
+  <p>Colour softens over the following weeks and is fully healed at 4 to 6 weeks, which is the result you judge. The 2nd session, back at Suite F, fills any strokes that healed light and is already paid for. A Yearly Touch-Up about 12 months later ($350 with Livy, $495 with Adriana) refreshes the colour, and healed brows get SPF whenever they are in the sun.</p>
+</div></section>
+"""
+
+SALEM_NANO = """
+<section class="section section-alt" id="salem-nano-plan"><div class="container service-prose">
+  <h2>What Should You Expect From Nano Brows at the Salem, NH Studio, From the Drive to the Healed Result?</h2>
+  <p class="direct-answer">Nano Brows at 117A Main Street takes 2 to 3 hours, looks darker for the first few days, flakes lightly, and is fully healed at 4 to 6 weeks; the included 2nd session 6 to 8 weeks later completes it, and the strokes typically last 1 to 3 years, at the same price as the Wilmington studio: $650 with Livy or $990 with Adriana.</p>
+  <h3>Coming From Massachusetts</h3>
+  <p>Many Salem clients cross the state line: Methuen is 4.5 miles away, Haverhill 8.4 and North Andover 8.7. The quickest way in is I-93 to Exit 2 at Pelham Road, then about 1.5 miles to Main Street, which is NH Route 97, in the Salem Depot area. There is no passenger rail to Salem, since the MBTA Commuter Rail stops at Lowell and Haverhill, so plan on driving both visits. The price, the 2nd session and the Yearly Touch-Up are the same as in Wilmington; only the studio changes.</p>
+  <h3>Sparse or Over-Plucked Brows</h3>
+  <p>Nano Brows is built for brows that thinned out or never grew back fully: each stroke is drawn with a single ultra-fine needle, thinner than a blade stroke, and placed between the hairs that remain. Because the needle causes less trauma, it is also the usual choice for sensitive skin. Pregnancy, breastfeeding, being under 18 and current isotretinoin use are refused, and very oily skin is usually steered to Ombr&eacute; Shading, done at the same studio.</p>
+  <h3>A Consultation in Your Language</h3>
+  <p>Adriana consults in English, Portuguese and Spanish, so the brow mapping, the colour choice and the aftercare instructions can all be explained in the language you are most comfortable with. Questions between visits go to the Salem line, (978) 223-7496.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Nano Brows healing timeline for a Salem client">
+  <table>
+    <caption>Nano Brows healing timeline for a Salem, NH client</caption>
+    <thead>
+      <tr><th scope="col">When</th><th scope="col">What you see or do</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Right after</td><td>Slight redness around the strokes</td></tr>
+      <tr><td>First few days</td><td>Darker, sharper brows than the final result</td></tr>
+      <tr><td>Days 7 to 10</td><td>No heavy sweating or intense exercise</td></tr>
+      <tr><td>Days 10 to 14</td><td>Light flaking ends; no makeup on the brows until then</td></tr>
+      <tr><td>Weeks 4 to 6</td><td>Fully healed colour, the result you judge</td></tr>
+      <tr><td>Weeks 6 to 8</td><td>Included 2nd session back at 117A Main Street</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+"""
+
 _LOCAL_PLANS = {
+    "services/eyebrows/nano-brows/wilmington-ma/index.html": ("wilmington-nano-plan", WILM_NANO),
+    "services/eyebrows/nano-brows/salem-nh/index.html": ("salem-nano-plan", SALEM_NANO),
     "services/lips/lip-blush/wilmington-ma/index.html": ("wilmington-lipblush-plan", WILM_LIPBLUSH),
     "services/lips/lip-blush/salem-nh/index.html": ("salem-lipblush-plan", SALEM_LIPBLUSH),
     "services/eyebrows/microblading/wilmington-ma/index.html": ("wilmington-micro-plan", WILM_MICRO),
