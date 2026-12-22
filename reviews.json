@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:28:27Z",
+ "updated": "2026-12-22T17:33:25Z",
  "units": {
   "wilmington": {
    "label": "Wilmington, MA",
@@ -11,7 +11,7 @@
    "label": "Salem, NH",
    "maps": "https://maps.google.com/?cid=8332848331847351639",
    "rating": 4.6,
-   "total": 18
+   "total": 19
   }
  },
  "reviews": {
@@ -1395,10 +1395,10 @@
    "month": "September 2024",
    "source": "google"
   },
-  "AbFvOqm70BTbvsl2-HH4jmSRHHTJs87lPAWc79cfUo2zDzjcFe9KV7xYIfs9uJEi034Gsawt4K8N8g": {
-   "id": "AbFvOqm70BTbvsl2-HH4jmSRHHTJs87lPAWc79cfUo2zDzjcFe9KV7xYIfs9uJEi034Gsawt4K8N8g",
+  "AbFvOqlyiV_wTFIM0WEs83R1ueczyZmW8ne4I-o6jEvI0aSXo8JcmJfbWcKmvCbse4XCA9Sae8jadw": {
+   "id": "AbFvOqlyiV_wTFIM0WEs83R1ueczyZmW8ne4I-o6jEvI0aSXo8JcmJfbWcKmvCbse4XCA9Sae8jadw",
    "unit": "wilmington",
-   "name": "Taylor R.",
+   "name": "Taylor",
    "rating": 5,
    "text": "Adriana is so talented at what she does and has a huge heart. First off, her business is decorated flawlessly. It’s gorgeous and extremely clean. Adriana’s talent is truly perfect. She is detailed oriented and extremely precise. Adriana worked on my mother’s eyebrows after her cancer treatment. There was absolutely no pain or redness. The work she did was perfect. We are so grateful for her big heart and amazing talent.",
    "date": "2024-09-14",
@@ -1470,7 +1470,7 @@
    "unit": "wilmington",
    "name": "Erika M.",
    "rating": 5,
-   "text": "I had the pleasure of getting microblading done by Adriana, and it was one of the best experiences. The workspace was super clean and comfortable, and the service, from scheduling the appointment to receiving the treatment, was excellent. Best of all, you feel comfortable and at ease, and they speak both Spanish and English. Adriana and her colleagues are excellent with anyone who chooses to have the procedure done.",
+   "text": "I had the pleasure of getting microblading done by Adriana, and it was one of the best experiences. The workspace was super clean and comfortable, and the service, from scheduling the appointment to receiving the treatment itself, was excellent. Best of all, you feel comfortable and at ease, and they speak both Spanish and English. Adriana and her colleagues are excellent with anyone who chooses to have the procedure done.",
    "date": "2024-06-28",
    "month": "June 2024",
    "source": "google"
@@ -1573,6 +1573,16 @@
    "text": "I am thrilled to write a glowing review for Adriana's microblading services. As someone who has experienced her work firsthand, I can confidently say that she is one of the best in the business. Last year, Adriana did my initial microblading procedure and I was blown away by the results. Not only did she take the time to understand my desired outcome, but she also made sure that I was comfortable throughout the entire process. Her attention to detail was impeccable, and she truly has an artist's eye for shaping eyebrows. Today, I went back to Adriana for my one-year touch-up and once again, she did not disappoint. Her expertise in microblading was evident as she made minor adjustments to my brows, ensuring that they still looked natural and full. She also took the time to educate me on how to maintain my new look and provided valuable advice on how to care for my brows post-treatment. What sets Adriana apart is not only her technical skill but also her dedication to providing exceptional customer service. She is kind, patient, and attentive to her clients' needs, which makes the experience all the more enjoyable. I left feeling confident and beautiful, thanks to her exceptional work. Overall, I cannot recommend Adriana enough. Her microblading services are top-notch, and she is truly one of the best in the industry. If you're looking for natural-looking, expertly-shaped eyebrows, Adriana is the person to see.",
    "date": "2023-05-05",
    "month": "May 2023",
+   "source": "google"
+  },
+  "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw": {
+   "id": "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw",
+   "unit": "salem",
+   "name": "Denise Q.",
+   "rating": 5,
+   "text": "Salem, NH location is as wonderful as the Wilmington, MA location. Impeccably decorated, calming atmosphere and pampering beyond belief. I won't go anywhere else for these procedures!",
+   "date": "2026-12-19",
+   "month": "December 2026",
    "source": "google"
   },
   "AbFvOqnnx-Xhui31tUf2yWzcO-GpLwNE1v1fy67NPVazAc1GuGbMVhd5ZuMlehL0wNhqjwUl0if2FA": {
@@ -2112,9 +2122,9 @@
   },
   "_any": {
    "all": [
+    "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw",
     "AbFvOqnnx-Xhui31tUf2yWzcO-GpLwNE1v1fy67NPVazAc1GuGbMVhd5ZuMlehL0wNhqjwUl0if2FA",
-    "AbFvOqno6HW8OMqNne3tvMUreqWsA1JhTrjqFHzTpmib9r1j0tIYtP10OkbbZiwi0Ij2JES0M-ICmA",
-    "AbFvOqkU1JuDrSIiqy4orYAYD4hArmXga93b8tb26GRlECdFSj4qX31yp-Ofu88HvKqezu1PWRFW"
+    "AbFvOqno6HW8OMqNne3tvMUreqWsA1JhTrjqFHzTpmib9r1j0tIYtP10OkbbZiwi0Ij2JES0M-ICmA"
    ],
    "wilmington": [
     "AbFvOqno6HW8OMqNne3tvMUreqWsA1JhTrjqFHzTpmib9r1j0tIYtP10OkbbZiwi0Ij2JES0M-ICmA",
@@ -2122,23 +2132,23 @@
     "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A"
    ],
    "salem": [
+    "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw",
     "AbFvOqnnx-Xhui31tUf2yWzcO-GpLwNE1v1fy67NPVazAc1GuGbMVhd5ZuMlehL0wNhqjwUl0if2FA",
-    "AbFvOqkU1JuDrSIiqy4orYAYD4hArmXga93b8tb26GRlECdFSj4qX31yp-Ofu88HvKqezu1PWRFW",
-    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ"
+    "AbFvOqkU1JuDrSIiqy4orYAYD4hArmXga93b8tb26GRlECdFSj4qX31yp-Ofu88HvKqezu1PWRFW"
    ]
   },
   "_home": {
    "all": [
-    "AbFvOqnnx-Xhui31tUf2yWzcO-GpLwNE1v1fy67NPVazAc1GuGbMVhd5ZuMlehL0wNhqjwUl0if2FA",
+    "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw",
     "fresha-059fec14c64241e8",
-    "AbFvOqno6HW8OMqNne3tvMUreqWsA1JhTrjqFHzTpmib9r1j0tIYtP10OkbbZiwi0Ij2JES0M-ICmA",
+    "AbFvOqnnx-Xhui31tUf2yWzcO-GpLwNE1v1fy67NPVazAc1GuGbMVhd5ZuMlehL0wNhqjwUl0if2FA",
     "fresha-769bc74f2eb348ee",
-    "AbFvOqkU1JuDrSIiqy4orYAYD4hArmXga93b8tb26GRlECdFSj4qX31yp-Ofu88HvKqezu1PWRFW",
+    "AbFvOqno6HW8OMqNne3tvMUreqWsA1JhTrjqFHzTpmib9r1j0tIYtP10OkbbZiwi0Ij2JES0M-ICmA",
     "fresha-e57a17ec47ccf82b",
-    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
+    "AbFvOqkU1JuDrSIiqy4orYAYD4hArmXga93b8tb26GRlECdFSj4qX31yp-Ofu88HvKqezu1PWRFW",
     "fresha-86980d39e27b23a8",
-    "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A",
-    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ"
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
+    "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A"
    ]
   }
  }
