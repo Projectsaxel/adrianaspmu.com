@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T17:33:25Z",
+ "updated": "2026-12-25T17:14:28Z",
  "units": {
   "wilmington": {
    "label": "Wilmington, MA",
    "maps": "https://maps.google.com/?cid=16715673055892397510",
    "rating": 4.9,
-   "total": 235
+   "total": 236
   },
   "salem": {
    "label": "Salem, NH",
@@ -15,6 +15,16 @@
   }
  },
  "reviews": {
+  "AbFvOqmz1BusCbgOPseiV4gwfRaKtgcSXEiZeyM2XsgV7wUNj3JRZf36LnL1MNq00c1P_jMmhfC3": {
+   "id": "AbFvOqmz1BusCbgOPseiV4gwfRaKtgcSXEiZeyM2XsgV7wUNj3JRZf36LnL1MNq00c1P_jMmhfC3",
+   "unit": "wilmington",
+   "name": "Viviane S.",
+   "rating": 5,
+   "text": "Fui maravilhosamente atendida pela Livy! Ótima profissional (Translated by Google) I received wonderful service from Livy! She's a great professional.",
+   "date": "2026-12-24",
+   "month": "December 2026",
+   "source": "google"
+  },
   "AbFvOqno6HW8OMqNne3tvMUreqWsA1JhTrjqFHzTpmib9r1j0tIYtP10OkbbZiwi0Ij2JES0M-ICmA": {
    "id": "AbFvOqno6HW8OMqNne3tvMUreqWsA1JhTrjqFHzTpmib9r1j0tIYtP10OkbbZiwi0Ij2JES0M-ICmA",
    "unit": "wilmington",
@@ -1470,7 +1480,7 @@
    "unit": "wilmington",
    "name": "Erika M.",
    "rating": 5,
-   "text": "I had the pleasure of getting microblading done by Adriana, and it was one of the best experiences. The workspace was super clean and comfortable, and the service, from scheduling the appointment to receiving the treatment itself, was excellent. Best of all, you feel comfortable and at ease, and they speak both Spanish and English. Adriana and her colleagues are excellent with anyone who chooses to have the procedure done.",
+   "text": "I had the pleasure of getting microblading done by Adriana, and it was one of the best experiences. The workspace was super clean and comfortable, and the service, from scheduling the appointment to receiving the treatment, was excellent. Best of all, you feel comfortable and at ease, and they speak both Spanish and English. Adriana and her colleagues are excellent with anyone who chooses to have the procedure done.",
    "date": "2024-06-28",
    "month": "June 2024",
    "source": "google"
@@ -1725,16 +1735,6 @@
    "month": "July 2026",
    "source": "google"
   },
-  "fresha-6ff9986f580a1b67": {
-   "id": "fresha-6ff9986f580a1b67",
-   "unit": "wilmington",
-   "name": "Rita N.",
-   "rating": 5,
-   "text": "I had a great experience with Adriana! She did my eyebrows and eyeliners in one session , and everything looked just the way I wanted! Thank you, Adriana!",
-   "date": "2026-11-25",
-   "month": "November 2026",
-   "source": "fresha"
-  },
   "fresha-7a1596f488f0ebc9": {
    "id": "fresha-7a1596f488f0ebc9",
    "unit": "wilmington",
@@ -1772,6 +1772,16 @@
    "rating": 5,
    "text": "Adriana is skilled and especially talented in the art of permanent makeup. She made me feel comfortable and explained the procedure while making sure she understood the results I was looking for. She was very patient and took time to be sure my brows exceeded my expectations! The salon was welcoming and tastefully decorated. Going to Adrian’s is worth every penny! I couldn’t be happier with their services.",
    "date": "2026-12-17",
+   "month": "December 2026",
+   "source": "fresha"
+  },
+  "fresha-342bbc9047555566": {
+   "id": "fresha-342bbc9047555566",
+   "unit": "wilmington",
+   "name": "Jessica M.",
+   "rating": 5,
+   "text": "Excellent work! If I could make one suggestion...could the front office assistant stop coming in during the tattooing session. This is on my face, any another tattoo artist in my life has never had someone come into my station and distract the artist while they are tattooing me. I expect the same especially something as sensitive as my face. I trust Adriana with my face and would see her time and time again. &lt;3",
+   "date": "2026-12-23",
    "month": "December 2026",
    "source": "fresha"
   },
@@ -2122,14 +2132,14 @@
   },
   "_any": {
    "all": [
+    "AbFvOqmz1BusCbgOPseiV4gwfRaKtgcSXEiZeyM2XsgV7wUNj3JRZf36LnL1MNq00c1P_jMmhfC3",
     "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw",
-    "AbFvOqnnx-Xhui31tUf2yWzcO-GpLwNE1v1fy67NPVazAc1GuGbMVhd5ZuMlehL0wNhqjwUl0if2FA",
-    "AbFvOqno6HW8OMqNne3tvMUreqWsA1JhTrjqFHzTpmib9r1j0tIYtP10OkbbZiwi0Ij2JES0M-ICmA"
+    "AbFvOqnnx-Xhui31tUf2yWzcO-GpLwNE1v1fy67NPVazAc1GuGbMVhd5ZuMlehL0wNhqjwUl0if2FA"
    ],
    "wilmington": [
+    "AbFvOqmz1BusCbgOPseiV4gwfRaKtgcSXEiZeyM2XsgV7wUNj3JRZf36LnL1MNq00c1P_jMmhfC3",
     "AbFvOqno6HW8OMqNne3tvMUreqWsA1JhTrjqFHzTpmib9r1j0tIYtP10OkbbZiwi0Ij2JES0M-ICmA",
-    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
-    "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A"
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ"
    ],
    "salem": [
     "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw",
@@ -2139,6 +2149,8 @@
   },
   "_home": {
    "all": [
+    "AbFvOqmz1BusCbgOPseiV4gwfRaKtgcSXEiZeyM2XsgV7wUNj3JRZf36LnL1MNq00c1P_jMmhfC3",
+    "fresha-342bbc9047555566",
     "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw",
     "fresha-059fec14c64241e8",
     "AbFvOqnnx-Xhui31tUf2yWzcO-GpLwNE1v1fy67NPVazAc1GuGbMVhd5ZuMlehL0wNhqjwUl0if2FA",
@@ -2147,8 +2159,7 @@
     "fresha-e57a17ec47ccf82b",
     "AbFvOqkU1JuDrSIiqy4orYAYD4hArmXga93b8tb26GRlECdFSj4qX31yp-Ofu88HvKqezu1PWRFW",
     "fresha-86980d39e27b23a8",
-    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ",
-    "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A"
+    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ"
    ]
   }
  }
