@@ -1026,7 +1026,128 @@ SALEM_NANO = """
 </div></section>
 """
 
+# --- Ombre Shading e Nano Combo (Wilmington e Salem) (28/12/2026) -----------
+# P0 do SEO-PLANO, proximos da fila depois do PR #52. Bloco UNICO por pagina,
+# cada um com uma pergunta diferente: Ombre/Wilmington = pele oleosa e academia;
+# Ombre/Salem = rotina de skincare antes e depois; Nano Combo/Wilmington = qual
+# das 3 tecnicas com traco; Nano Combo/Salem = o que resolver antes de dirigir.
+# Fatos copiados das paginas-mae, do /aftercare/ e das paginas das unidades.
+# Sem preco novo. Os blocos de Salem nao dizem qual artista atende la: o site
+# se contradiz nisso (pendencia no SEO-PLANO).
+WILM_OMBRE = """
+<section class="section section-alt" id="wilmington-ombre-plan"><div class="container service-prose">
+  <h2>Is Ombr&eacute; Shading the Right Brow for Oily Skin, and How Does It Fit a Wilmington, MA Routine?</h2>
+  <p class="direct-answer">Ombr&eacute; Shading is the brow technique that holds best on oily skin, because it builds colour in fine dots instead of hair strokes that tend to blur; at 211 Lowell Street, Suite F, it takes 2 to 3 hours, keeps you out of the gym for 7 to 10 days and the sauna for 14, and typically lasts 1 to 3 years.</p>
+  <h3>Why Shading Holds Where Strokes Blur</h3>
+  <p>Oil works against thin lines. A hair stroke on oily skin can soften until the strokes run together, while a shaded brow has no lines to lose: the pigment is placed as a field of dots, densest at the tail and lighter toward the front. That also makes it a common choice for mature skin, and for anyone who already fills in their brows with powder or pencil every morning and wants that same finish without the step.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Ombr&eacute; Shading compared with stroke techniques at the Wilmington studio">
+  <table>
+    <caption>Which brow finish suits which client at the Wilmington, MA studio</caption>
+    <thead>
+      <tr><th scope="col">If you want</th><th scope="col">Technique</th><th scope="col">Livy / Adriana</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>A filled, powdered brow, or you have oily skin</td><td>Ombr&eacute; Shading</td><td>$550 / $790</td></tr>
+      <tr><td>Only fine hair strokes, no shading</td><td>Nano Brows</td><td>$650 / $990</td></tr>
+      <tr><td>Strokes at the front, shading through the body</td><td>Combo Brows</td><td>From $550 / $790</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>Gym, Hot Yoga and Sauna: What Waits</h3>
+  <p>Sweat is the restriction regular gym-goers notice most. Heavy sweating and intense exercise wait 7 to 10 days after each session, and saunas, steam rooms, hot yoga, pools and hot tubs wait 14 days, because heat and moisture soften the healing skin too early. With two sessions 6 to 8 weeks apart, that means two short breaks from training, not one long one.</p>
+  <h3>Too Dark on Day Three Is Normal</h3>
+  <p>Shaded brows look at their boldest in the first 3 to 5 days. Light flaking follows, the colour can look patchy for a while, and the healed shade is judged at 4 to 6 weeks. The included 2nd session, back in the same private suite on Route 129, evens out any light spots. If you have an important meeting or photos, keep them out of the first two weeks.</p>
+</div></section>
+"""
+
+SALEM_OMBRE = """
+<section class="section section-alt" id="salem-ombre-plan"><div class="container service-prose">
+  <h2>What Should Salem, NH Clients Change in Their Skincare Before and After Ombr&eacute; Shading?</h2>
+  <p class="direct-answer">Before Ombr&eacute; Shading at 117A Main Street, stop tweezing, waxing and tinting for 1 week and tell the studio about any recent Botox, peel or laser; afterwards, keep retinoids, AHA/BHA exfoliants, facials and peels away from the brows for 4 weeks and wear SPF once healed, since skincare and sun are two of the things that decide whether the shading lasts closer to 1 year or 3.</p>
+  <h3>Before You Drive to Main Street</h3>
+  <p>Arrive with clean, makeup-free skin and your natural brow hair grown in, so the artist can map the shape around it. Skip alcohol and caffeine for 24 to 48 hours. Botox, filler, a chemical peel or laser in the brow area calls for a waiting period, commonly at least two weeks and longer after peels and laser, and the artist sets the exact wait. Current isotretinoin use is a firm no: the usual standard is at least 6 months after the last dose, decided with your dermatologist.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Skincare timing around Ombr&eacute; Shading">
+  <table>
+    <caption>When each product or treatment can return after Ombr&eacute; Shading</caption>
+    <thead>
+      <tr><th scope="col">Product or treatment</th><th scope="col">Keep off the brows for</th><th scope="col">Reason</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Brow makeup, cleanser, sunscreen or moisturizer on the brows</td><td>10 to 14 days</td><td>The skin is still peeling</td></tr>
+      <tr><td>Retinoids, AHA and BHA exfoliants</td><td>4 weeks</td><td>They resurface skin faster than pigment settles</td></tr>
+      <tr><td>Facials, peels, microdermabrasion, laser</td><td>4 weeks</td><td>They can lift pigment</td></tr>
+      <tr><td>Direct sun and tanning beds</td><td>4 weeks</td><td>They fade pigment and cause blotchy healing</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>Keeping the Shading Once It Has Healed</h3>
+  <p>After healing, the routine is simple: SPF 30+ over the brows in the sun, and care with resurfacing products around them. Sun keeps fading pigment for as long as it stays in the skin, on a July day at Hampton Beach as much as in the first month. The Yearly Touch-Up, about 12 months later, refreshes the colour and is a separate paid visit from the included 2nd session.</p>
+  <h3>If You Fill In Your Brows Every Day</h3>
+  <p>Bring your usual brow pencil or powder, or a photo of your brows made up the way you like them, to the consultation. It shows the artist how dense and how dark you are used to seeing them, which is the main decision in a shaded brow. The consultation is available in English, Portuguese and Spanish, costs $50, and is credited toward the service.</p>
+</div></section>
+"""
+
+WILM_NANOCOMBO = """
+<section class="section section-alt" id="wilmington-nanocombo-plan"><div class="container service-prose">
+  <h2>Nano Combo, Combo Brows or Nano Brows: Which One Should You Book in Wilmington, MA?</h2>
+  <p class="direct-answer">Book Nano Combo if you want fine machine-drawn hair strokes and soft shading in the same brow; choose Nano Brows for strokes alone, or Combo Brows for Microblading strokes with shading. All three are done at 211 Lowell Street, Suite F, take 2 to 3 hours, and include the 2nd session 6 to 8 weeks later.</p>
+  <h3>The Difference Is the Stroke and the Shadow</h3>
+  <p>The names sound alike, so it helps to separate two questions. First, how is the stroke made? In Nano Combo and Nano Brows a digital machine draws it with an ultra-fine needle, which is often gentler on the skin; in Combo Brows it is a Microblading stroke, made by hand. Second, is there shading behind the strokes? Nano Combo and Combo Brows have it, and Nano Brows does not.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Nano Combo, Combo Brows and Nano Brows compared">
+  <table>
+    <caption>Three brow techniques at the Wilmington, MA studio, side by side</caption>
+    <thead>
+      <tr><th scope="col"></th><th scope="col">Nano Combo</th><th scope="col">Combo Brows</th><th scope="col">Nano Brows</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Hair strokes</td><td>Machine, ultra-fine needle</td><td>Microblading, by hand</td><td>Machine, ultra-fine needle</td></tr>
+      <tr><td>Soft shading</td><td>Yes</td><td>Yes</td><td>No</td></tr>
+      <tr><td>Typically lasts</td><td>1 to 3 years</td><td>1 to 3 years</td><td>1 to 3 years</td></tr>
+      <tr><td>Livy</td><td>$650</td><td>From $550</td><td>$650</td></tr>
+      <tr><td>Adriana</td><td>$990</td><td>From $790</td><td>$990</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>When the Shading Is Worth Adding</h3>
+  <p>Nano Combo and Nano Brows cost the same here, so the choice is about the look, not the budget. Shading helps when brows are sparse or uneven and strokes alone would leave skin showing between them, or when you like a more finished brow without going to a fully powdered one. If you want nobody to notice anything but hair, stay with strokes only.</p>
+  <h3>Deciding at the Consultation</h3>
+  <p>You do not have to arrive with the answer. Livy and Adriana both work from the private suite on Route 129, and the consultation looks at your skin, your natural brow hair and how much definition you want before a technique is chosen. It costs $50, credited toward the service. Clients from Reading, Woburn, Burlington and Andover who would rather settle questions first can call (781) 853-8063.</p>
+</div></section>
+"""
+
+SALEM_NANOCOMBO = """
+<section class="section section-alt" id="salem-nanocombo-plan"><div class="container service-prose">
+  <h2>What Should You Settle Before Driving to Salem, NH for Nano Combo Brows?</h2>
+  <p class="direct-answer">Before a Nano Combo appointment at 117A Main Street, settle three things: any medical clearance from your doctor, the 48-hour preparation, and two free dates 6 to 8 weeks apart, because the included 2nd session is what finishes the strokes and the shading. The appointment itself takes 2 to 3 hours.</p>
+  <h3>Medical Clearance Comes First</h3>
+  <p>A missing doctor&#x27;s note is a poor reason to drive up I-93 twice. Blood thinners, diabetes, autoimmune conditions and a history of keloid scarring need clearance before booking, and nobody should stop a prescribed blood thinner without their physician&#x27;s approval. Eczema or psoriasis active on the brow area postpones the visit until the skin clears. Pregnancy, breastfeeding, being under 18 and current isotretinoin use are refused.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Preparation checklist for Nano Combo Brows in Salem">
+  <table>
+    <caption>Countdown to a Nano Combo appointment in Salem, NH</caption>
+    <thead>
+      <tr><th scope="col">When</th><th scope="col">What to do</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Before booking</td><td>Get written clearance if a condition above applies</td></tr>
+      <tr><td>1 week before</td><td>Stop tweezing, waxing and tinting the brows</td></tr>
+      <tr><td>48 hours before</td><td>Stop non-essential ibuprofen, fish oil and vitamin E</td></tr>
+      <tr><td>24 to 48 hours before</td><td>No alcohol or caffeine</td></tr>
+      <tr><td>On the day</td><td>Light meal, clean skin, no brow makeup</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>What Happens in the 2 to 3 Hours</h3>
+  <p>The visit runs in a fixed order: consultation, brow mapping, pigment colour, numbing cream, then the nano hair strokes, and the soft powder shading last. The mapping is the moment to speak up, since the shape is agreed before any pigment goes in. You are at a curtained station with its own bed, lamp and mirror.</p>
+  <h3>Why the 2nd Date Matters More Here</h3>
+  <p>Nano Combo has two layers, and they can heal differently: a stroke may come back light while the shading holds, or the other way round. That is only visible once the skin has healed, at 4 to 6 weeks, which is why the 2nd session waits until weeks 6 to 8. It is included in the price. Coming from Derry, Windham or Haverhill, choose both dates with the calendar open; the studio is open Monday through Saturday, 10 to 6.</p>
+</div></section>
+"""
+
 _LOCAL_PLANS = {
+    "services/eyebrows/ombre-shading/wilmington-ma/index.html": ("wilmington-ombre-plan", WILM_OMBRE),
+    "services/eyebrows/ombre-shading/salem-nh/index.html": ("salem-ombre-plan", SALEM_OMBRE),
+    "services/eyebrows/nano-combo/wilmington-ma/index.html": ("wilmington-nanocombo-plan", WILM_NANOCOMBO),
+    "services/eyebrows/nano-combo/salem-nh/index.html": ("salem-nanocombo-plan", SALEM_NANOCOMBO),
     "services/eyebrows/nano-brows/wilmington-ma/index.html": ("wilmington-nano-plan", WILM_NANO),
     "services/eyebrows/nano-brows/salem-nh/index.html": ("salem-nano-plan", SALEM_NANO),
     "services/lips/lip-blush/wilmington-ma/index.html": ("wilmington-lipblush-plan", WILM_LIPBLUSH),
