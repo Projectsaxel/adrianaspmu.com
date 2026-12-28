@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:14:28Z",
+ "updated": "2026-12-28T20:49:29Z",
  "units": {
   "wilmington": {
    "label": "Wilmington, MA",
@@ -10,8 +10,8 @@
   "salem": {
    "label": "Salem, NH",
    "maps": "https://maps.google.com/?cid=8332848331847351639",
-   "rating": 4.6,
-   "total": 19
+   "rating": 4.7,
+   "total": 20
   }
  },
  "reviews": {
@@ -1585,6 +1585,16 @@
    "month": "May 2023",
    "source": "google"
   },
+  "AbFvOqnOkBqEkLL_4iFy9nVE7wPTNZZORjRkgbt9_KqRJztRPN87PyF0YVybwz-X-BJ5HfrxaT6EpA": {
+   "id": "AbFvOqnOkBqEkLL_4iFy9nVE7wPTNZZORjRkgbt9_KqRJztRPN87PyF0YVybwz-X-BJ5HfrxaT6EpA",
+   "unit": "salem",
+   "name": "Taylor",
+   "rating": 5,
+   "text": "Ariana is the most talented when it comes to eyebrow micro blading and is the only person who should be touching your brows! She has a heart of gold and we have been her client at her Wilmington location for almost 3 years now. Thank you Ariana!",
+   "date": "2026-12-26",
+   "month": "December 2026",
+   "source": "google"
+  },
   "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw": {
    "id": "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw",
    "unit": "salem",
@@ -1914,9 +1924,9 @@
   },
   "eyebrows": {
    "all": [
+    "AbFvOqnOkBqEkLL_4iFy9nVE7wPTNZZORjRkgbt9_KqRJztRPN87PyF0YVybwz-X-BJ5HfrxaT6EpA",
     "AbFvOqno6HW8OMqNne3tvMUreqWsA1JhTrjqFHzTpmib9r1j0tIYtP10OkbbZiwi0Ij2JES0M-ICmA",
-    "AbFvOqkU1JuDrSIiqy4orYAYD4hArmXga93b8tb26GRlECdFSj4qX31yp-Ofu88HvKqezu1PWRFW",
-    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ"
+    "AbFvOqkU1JuDrSIiqy4orYAYD4hArmXga93b8tb26GRlECdFSj4qX31yp-Ofu88HvKqezu1PWRFW"
    ],
    "wilmington": [
     "AbFvOqno6HW8OMqNne3tvMUreqWsA1JhTrjqFHzTpmib9r1j0tIYtP10OkbbZiwi0Ij2JES0M-ICmA",
@@ -1924,9 +1934,9 @@
     "AbFvOqlf6THY0nA4hxjvnqvgTkWafO8TbHAApmVzJO4jFOoPF3z8Co0K0sSWCDpjRwu8Cw5VMqln2A"
    ],
    "salem": [
+    "AbFvOqnOkBqEkLL_4iFy9nVE7wPTNZZORjRkgbt9_KqRJztRPN87PyF0YVybwz-X-BJ5HfrxaT6EpA",
     "AbFvOqkU1JuDrSIiqy4orYAYD4hArmXga93b8tb26GRlECdFSj4qX31yp-Ofu88HvKqezu1PWRFW",
-    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ",
-    "AbFvOqmi173WGqUVUZoew__44cK6PaKlD3qPetVZ6_iY518yYbDbKgogdvYyHf739O4T7vKGalP_2g"
+    "AbFvOql1aQ2etRWfplvEx0_W7yVZEt7hJu4mS9C91UoHBILb5znoPP5BpZeo6klGHcXc6jAECkUPTQ"
    ]
   },
   "lip-blush": {
@@ -2132,9 +2142,9 @@
   },
   "_any": {
    "all": [
+    "AbFvOqnOkBqEkLL_4iFy9nVE7wPTNZZORjRkgbt9_KqRJztRPN87PyF0YVybwz-X-BJ5HfrxaT6EpA",
     "AbFvOqmz1BusCbgOPseiV4gwfRaKtgcSXEiZeyM2XsgV7wUNj3JRZf36LnL1MNq00c1P_jMmhfC3",
-    "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw",
-    "AbFvOqnnx-Xhui31tUf2yWzcO-GpLwNE1v1fy67NPVazAc1GuGbMVhd5ZuMlehL0wNhqjwUl0if2FA"
+    "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw"
    ],
    "wilmington": [
     "AbFvOqmz1BusCbgOPseiV4gwfRaKtgcSXEiZeyM2XsgV7wUNj3JRZf36LnL1MNq00c1P_jMmhfC3",
@@ -2142,24 +2152,24 @@
     "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ"
    ],
    "salem": [
+    "AbFvOqnOkBqEkLL_4iFy9nVE7wPTNZZORjRkgbt9_KqRJztRPN87PyF0YVybwz-X-BJ5HfrxaT6EpA",
     "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw",
-    "AbFvOqnnx-Xhui31tUf2yWzcO-GpLwNE1v1fy67NPVazAc1GuGbMVhd5ZuMlehL0wNhqjwUl0if2FA",
-    "AbFvOqkU1JuDrSIiqy4orYAYD4hArmXga93b8tb26GRlECdFSj4qX31yp-Ofu88HvKqezu1PWRFW"
+    "AbFvOqnnx-Xhui31tUf2yWzcO-GpLwNE1v1fy67NPVazAc1GuGbMVhd5ZuMlehL0wNhqjwUl0if2FA"
    ]
   },
   "_home": {
    "all": [
-    "AbFvOqmz1BusCbgOPseiV4gwfRaKtgcSXEiZeyM2XsgV7wUNj3JRZf36LnL1MNq00c1P_jMmhfC3",
+    "AbFvOqnOkBqEkLL_4iFy9nVE7wPTNZZORjRkgbt9_KqRJztRPN87PyF0YVybwz-X-BJ5HfrxaT6EpA",
     "fresha-342bbc9047555566",
-    "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw",
+    "AbFvOqmz1BusCbgOPseiV4gwfRaKtgcSXEiZeyM2XsgV7wUNj3JRZf36LnL1MNq00c1P_jMmhfC3",
     "fresha-059fec14c64241e8",
-    "AbFvOqnnx-Xhui31tUf2yWzcO-GpLwNE1v1fy67NPVazAc1GuGbMVhd5ZuMlehL0wNhqjwUl0if2FA",
+    "AbFvOqnJ-hTARgV3B5CGpqYByDzKDZLOzuBNYmy2gwG3bn8NGeU2Q-QkowQ7hJY_YJB-AALrqOMnpw",
     "fresha-769bc74f2eb348ee",
-    "AbFvOqno6HW8OMqNne3tvMUreqWsA1JhTrjqFHzTpmib9r1j0tIYtP10OkbbZiwi0Ij2JES0M-ICmA",
+    "AbFvOqnnx-Xhui31tUf2yWzcO-GpLwNE1v1fy67NPVazAc1GuGbMVhd5ZuMlehL0wNhqjwUl0if2FA",
     "fresha-e57a17ec47ccf82b",
-    "AbFvOqkU1JuDrSIiqy4orYAYD4hArmXga93b8tb26GRlECdFSj4qX31yp-Ofu88HvKqezu1PWRFW",
+    "AbFvOqno6HW8OMqNne3tvMUreqWsA1JhTrjqFHzTpmib9r1j0tIYtP10OkbbZiwi0Ij2JES0M-ICmA",
     "fresha-86980d39e27b23a8",
-    "AbFvOqkJUNuBLU1SDm3maLi8bfBsglci2GihZCq9AJK5mOKTCXgi3oglGgE_Voa5AQFla5tLJ5WkSQ"
+    "AbFvOqkU1JuDrSIiqy4orYAYD4hArmXga93b8tb26GRlECdFSj4qX31yp-Ofu88HvKqezu1PWRFW"
    ]
   }
  }
